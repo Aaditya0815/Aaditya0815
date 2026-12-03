@@ -1,101 +1,67 @@
-<div align="center">
+## Aaditya Sabharwal
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=D4A855&center=true&vCenter=true&width=800&lines=Aaditya+Sabharwal;Robotics+%26+AI+Engineer;Embedded+Systems+%7C+C%2B%2B17+%7C+ROS2;Building+systems+that+fly+and+think." alt="Typing SVG" />
-<br/>
+[Portfolio](https://aaditya0815.github.io/) · [LinkedIn](https://linkedin.com/in/aaditya-sabharwal-128a7322a) · [Email](mailto:aadicolumban@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-050608?style=for-the-badge&logo=vercel&logoColor=D4A855)](https://aaditya0815.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-050608?style=for-the-badge&logo=linkedin&logoColor=D4A855)](https://linkedin.com/in/aaditya-sabharwal-128a7322a)
-[![Email](https://img.shields.io/badge/Email-050608?style=for-the-badge&logo=gmail&logoColor=D4A855)](mailto:aadicolumban@gmail.com)
-
-</div>
-
-<br/>
+Robotics & AI undergraduate at Thapar Institute of Engineering & Technology (TIET), working across autonomous robots, NVIDIA Jetson edge perception, predictive maintenance ML, and C++ / ROS 2 systems. Previously an R&D intern on autonomous UAV perception at IoTechWorld Avigation; currently building bench hardware and firmware for [PranaSense](https://github.com/Aaditya0815/pranasense-tactical-telemetry).
 
 ---
 
-### 🚀 Identity
-
-**B.E. Robotics & AI | Thapar Institute of Engineering & Technology**
-
-Building systems at the intersection of embedded firmware, computer vision, and autonomous kinematics. I prioritize raw performance, zero-copy pipelines, and defensible architectures.
-
-- 🛰️ **CURRENTLY**: R&D Intern @ **IoTechWorld Avigation** — Defense Swarm Drone Program. Implementing YOLOv8n TensorRT tracking on Jetson hardware (25.7 FPS).
-- 🤖 **PREVIOUSLY**: Built a gesture-controlled UR5e arm simulation (Best Project @ Orangewood Robotics).
-- ⚡ **ENGINEERING DNA**: C++ first, Python second. Real-time perception, Kalman Filtering, and hardware-software co-design.
-
----
-
-### 🛠️ Arsenal
-
-**FIRMWARE & LANGUAGES**
-<br/>
-![C++17](https://img.shields.io/badge/C++17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded_C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
-<br/>
-
-**ROBOTICS & PERCEPTION**
-<br/>
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![TensorRT](https://img.shields.io/badge/TensorRT-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-<br/>
-
-**HARDWARE & CAD**
-<br/>
-![Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-FEA800?style=for-the-badge&logo=solidworks&logoColor=white)
-![Custom PCBs](https://img.shields.io/badge/Custom_PCBs-0A3A6A?style=for-the-badge&logo=altium&logoColor=white)
-
----
-
-### 🚁 Flagship Architecture
-
-<table width="100%">
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aaditya0815/drone-routing-engine">drone-routing-engine</a></h3>
-      <p><b>C++17 Drone Routing & NFZ Avoidance</b></p>
-      <p>Built for the Goldman Sachs India Engineering Hackathon. Implements Liang-Barsky slab clipping for rectangular NFZ avoidance, closest-point projection for cylindrical NFZs, and greedy deadline-weighted delivery ordering.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-      </p>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/Aaditya0815/satdog-quadruped-ros2">
+        <img src="https://raw.githubusercontent.com/Aaditya0815/satdog-quadruped-ros2/main/docs/media/satdog_build.jpg" height="175" alt="SatDog 8-DOF Quadruped" />
+      </a>
+      <br/>
+      <sub><a href="https://github.com/Aaditya0815/satdog-quadruped-ros2"><b>SatDog</b></a> — 8-DOF ROS 2 &amp; Orin quadruped</sub>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aaditya0815/gesture-arm-ros2">gesture-arm-ros2</a></h3>
-      <p><b>Real-Time Gesture-Controlled UR5e Arm (ROS2)</b></p>
-      <p>Best Project @ Orangewood Robotics. Real-time hand-pose tracking via MediaPipe → 8-pass iterative IK solver → UR5e joint control over UDP with a 1€ Adaptive Filter.</p>
-      <p>
-        <img src="https://img.shields.io/badge/ROS2-22314E?style=flat-square&logo=ros&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      </p>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/Aaditya0815/robominds-acoustic-patrol">
+        <img src="https://raw.githubusercontent.com/Aaditya0815/robominds-acoustic-patrol/main/results/ros2/rviz_patrol_live.jpg" height="175" alt="RoboMinds Live RViz2 Patrol" />
+      </a>
+      <br/>
+      <sub><a href="https://github.com/Aaditya0815/robominds-acoustic-patrol"><b>RoboMinds</b></a> — Acoustic fault patrol (ROS 2)</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aaditya0815/food-court-optimizer">food-court-optimizer</a></h3>
-      <p><b>C++ Queue Management Simulator</b></p>
-      <p>Terminal-based simulator using std::queue for FIFO stall management and a greedy minimum-wait algorithm for automatic customer allocation. Live-demonstrated.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Aaditya0815/Autonomous-Vehicle-Braking-Analysis">Autonomous-Vehicle-Braking</a></h3>
-      <p><b>Anomaly Detection in AV CAN Bus Data</b></p>
-      <p>PELT & CUSUM change-point detection + Isolation Forest anomaly scoring on 40,000+ synthetic CAN-bus telemetry points. AUC = 0.8473.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-      </p>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/Aaditya0815/jet-engine-rul-prediction">
+        <img src="https://raw.githubusercontent.com/Aaditya0815/jet-engine-rul-prediction/main/results/figures/FD004_regime_effect.png" height="175" alt="Jet Engine RUL Regime Normalization" />
+      </a>
+      <br/>
+      <sub><a href="https://github.com/Aaditya0815/jet-engine-rul-prediction"><b>C-MAPSS RUL</b></a> — Condition-aware jet ML</sub>
     </td>
   </tr>
 </table>
 
-<br/>
+---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aaditya0815&color=d4a855&style=for-the-badge&label=SYSTEM+PINGS" />
-</div>
+### Robotics, Autonomy & Edge AI
+
+| Project | Overview | Stack & Result |
+| :--- | :--- | :--- |
+| [**satdog-quadruped-ros2**](https://github.com/Aaditya0815/satdog-quadruped-ros2) | 7.5 kg PLA-CF 8-DOF linkage-knee quadruped with closed-form IK, analytical 4-bar knee solver, Isaac Sim URDF parity, LiDAR obstacle gating (`/safety_stop`), and JetPack 6 CH341 kernel driver. | `ROS 2 Humble` · `Jetson Orin` · `ESP32` · `Isaac Sim` |
+| [**jetson-uav-vio-tracker**](https://github.com/Aaditya0815/jetson-uav-vio-tracker) | Real-time FP16 TensorRT YOLOv8 detection, 8-state Kalman SORT / DeepSORT-lite tracking, WebGCS/RTSP click-to-lock, and MAVLink `BODY_NED` follow control on Nano & Orin — plus GPS-denied VIO RTH architecture (`Msg 180` closed-loop STROBE, `sqrtVINS`, EKF3 Z-inflation). | `TensorRT` · `GStreamer NVMM` · `ArduPilot` · `25.7 / 40.3 FPS` (`4.5x` NEON speedup) |
+| [**robominds-acoustic-patrol**](https://github.com/Aaditya0815/robominds-acoustic-patrol) | Non-contact acoustic predictive maintenance for rotating machinery paired with an autonomous Ignition Gazebo 6 inspection rover. Zero-label AdaBN domain adaptation + Grad-CAM harmonic verification. | `PyTorch` · `ROS 2` · `99.43%` acc · `9.12 MB` INT8 (`6.09 ms` CPU) |
+| [**gesture-arm-ros2**](https://github.com/Aaditya0815/gesture-arm-ros2) | Gesture-controlled UR5e simulation using MediaPipe Pose & Hands over UDP, 8-pass iterative IK with URDF base correction, and 1€ adaptive filtering. *Best Project — Orangewood Robotics Workshop.* | `ROS 2` · `MediaPipe` · `Python` · `RViz2` |
+
+### Predictive Maintenance, Algorithms & Systems
+
+| Project | Overview | Stack & Result |
+| :--- | :--- | :--- |
+| [**jet-engine-rul-prediction**](https://github.com/Aaditya0815/jet-engine-rul-prediction) | Leakage-free Remaining Useful Life pipeline on NASA C-MAPSS (`FD001–FD004`): K-Means operating-regime clustering (`silhouette 0.997`), 4-mode ablation, 5-fold `GroupKFold` CV, 15 `pytest` tests, and Streamlit triage app. | `Python` · `scikit-learn` · `Streamlit` · `-15.3%` FD004 RMSE · `86.8%` Alert Recall |
+| [**drone-routing-engine**](https://github.com/Aaditya0815/drone-routing-engine) | Multi-agent UAV routing and temporal scheduling engine (*Goldman Sachs India Hackathon*): analytic circular & Liang-Barsky rectangular NFZ clipping, departure window scheduling, and mid-route battery charging. | `C++17` · `Computational Geometry` · `jsoncpp` |
+| [**Autonomous-Vehicle-Braking-Analysis**](https://github.com/Aaditya0815/Autonomous-Vehicle-Braking-Analysis) | PELT / CUSUM change-point detection and unsupervised anomaly scoring (Isolation Forest, LOF, Z-Score) across 40,710 CAN-bus telemetry samples. | `Python` · `ruptures` · `scikit-learn` · `0.85 AUC` |
+
+### Product Prototypes & Live Demos
+
+- [**pranasense-tactical-telemetry**](https://github.com/Aaditya0815/pranasense-tactical-telemetry) · [**Live 3D Sim**](https://aaditya0815.github.io/pranasense-tactical-telemetry/) — Two-node high-altitude soldier readiness telemetry system (thoracic bioimpedance HAPE detection + Picatinny foregrip Simple Reaction Time). Interactive command dashboard and 3D hardware concepts live; bench hardware & firmware build in progress.
+- [**applyos**](https://github.com/Aaditya0815/applyos) — Full-stack internship outreach workbench (`React`, `Express`, `SQLite`, `Claude API`, `Puppeteer`, `Gmail OAuth2`) with domain-aware resume selection and Kanban tracking.
+- [**plateview-ar-menu-demo**](https://github.com/Aaditya0815/plateview-ar-menu-demo) · [**Live 3D Demo**](https://aaditya0815.github.io/plateview-ar-menu-demo/) — Offline zero-dependency Three.js WebGL2 PBR dish renderer with lighting presets, plating SOP explode mode, and browser Table AR.
+
+---
+
+### Core Stack
+
+- **Languages:** `C++17`, `Python`, `Embedded C`, `TypeScript / JavaScript`, `SQL`
+- **Robotics & Edge AI:** `ROS 2 (Humble / Lyrical)`, `TensorRT`, `NVIDIA Jetson (Nano / Orin)`, `GStreamer NVMM`, `ArduPilot / MAVLink`, `OpenCV`, `Ignition Gazebo`, `Isaac Sim`
+- **ML & Data:** `PyTorch`, `scikit-learn`, `NumPy / Pandas`, `Streamlit`, `ruptures`, `pytest`
+- **Hardware & CAD:** `ESP32`, `SolidWorks (FEA)`, `PTC CREO`, `Eagle CAD (PCB)`
