@@ -54,7 +54,7 @@ Robotics & AI undergraduate at Thapar Institute of Engineering & Technology (TIE
 ### Product Prototypes & Live Demos
 
 - [**pranasense-tactical-telemetry**](https://github.com/Aaditya0815/pranasense-tactical-telemetry) · [**Live 3D Sim**](https://aaditya0815.github.io/pranasense-tactical-telemetry/) — Two-node high-altitude soldier readiness telemetry system (thoracic bioimpedance HAPE detection + Picatinny foregrip Simple Reaction Time). Interactive command dashboard and 3D hardware concepts live; bench hardware & firmware build in progress.
-- [**applyos**](https://github.com/Aaditya0815/applyos) — Full-stack internship outreach workbench (`React`, `Express`, `SQLite`, `Claude API`, `Puppeteer`, `Gmail OAuth2`) with domain-aware resume selection and Kanban tracking.
+- [**applyos**](https://github.com/Aaditya0815/applyos) — Local-first internship discovery & cold-outreach workbench (`React 19`, `Express 5`, `SQLite`) pulling live Greenhouse/Lever/Ashby/SimplifyJobs ATS feeds, DNS MX contact mining, zero-key + multi-provider AI drafting (Gemini / Claude / Groq / Ollama), SMTP/OAuth2 PDF dispatch, 7-column Kanban, and 8 automated tests.
 - [**plateview-ar-menu-demo**](https://github.com/Aaditya0815/plateview-ar-menu-demo) · [**Live 3D Demo**](https://aaditya0815.github.io/plateview-ar-menu-demo/) — Offline zero-dependency Three.js WebGL2 PBR dish renderer with lighting presets, plating SOP explode mode, and browser Table AR.
 
 ---
