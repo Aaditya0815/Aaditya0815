@@ -2,7 +2,7 @@
 
 [Portfolio](https://aaditya0815.github.io/) · [LinkedIn](https://linkedin.com/in/aaditya-sabharwal-128a7322a) · [Email](mailto:aadicolumban@gmail.com)
 
-Robotics & AI undergraduate at Thapar Institute of Engineering & Technology (TIET), working across autonomous robots, NVIDIA Jetson edge perception, predictive maintenance ML, and C++ / ROS 2 systems. Previously an R&D intern on autonomous UAV perception at IoTechWorld Avigation; currently building bench hardware and firmware for [PranaSense](https://github.com/Aaditya0815/pranasense-tactical-telemetry).
+Robotics & AI undergraduate at Thapar Institute of Engineering & Technology (TIET), working across autonomous robots, NVIDIA Jetson edge perception, predictive maintenance ML, and C++ / ROS 2 systems. Previously an R&D intern on autonomous UAV perception at **IoTechWorld Avigation** (2026) and mechanical/robotics intern at **ELC, TIET** (2025); currently building bench hardware and firmware for [PranaSense](https://github.com/Aaditya0815/pranasense-tactical-telemetry).
 
 ---
 
@@ -39,9 +39,9 @@ Robotics & AI undergraduate at Thapar Institute of Engineering & Technology (TIE
 | Project | Overview | Stack & Result |
 | :--- | :--- | :--- |
 | [**satdog-quadruped-ros2**](https://github.com/Aaditya0815/satdog-quadruped-ros2) | 7.5 kg PLA-CF 8-DOF linkage-knee quadruped with closed-form IK, analytical 4-bar knee solver, Isaac Sim URDF parity, LiDAR obstacle gating (`/safety_stop`), and JetPack 6 CH341 kernel driver. | `ROS 2 Humble` · `Jetson Orin` · `ESP32` · `Isaac Sim` |
-| [**jetson-uav-vio-tracker**](https://github.com/Aaditya0815/jetson-uav-vio-tracker) | Real-time FP16 TensorRT YOLOv8 detection, 8-state Kalman SORT / DeepSORT-lite tracking, WebGCS/RTSP click-to-lock, and MAVLink `BODY_NED` follow control on Nano & Orin — plus GPS-denied VIO RTH architecture (`Msg 180` closed-loop STROBE, `sqrtVINS`, EKF3 Z-inflation). | `TensorRT` · `GStreamer NVMM` · `ArduPilot` · `25.7 / 40.3 FPS` (`4.5x` NEON speedup) |
+| [**jetson-uav-vio-tracker**](https://github.com/Aaditya0815/jetson-uav-vio-tracker) | Real-time FP16 TensorRT YOLOv8 detection (`113.1 ms → ~34 ms`, `3.3×` speedup), 8-state Kalman SORT / DeepSORT-lite tracking, WebGCS/RTSP click-to-lock, and MAVLink `BODY_NED` follow control on Nano & Orin — plus GPS-denied VIO RTH architecture (`Msg 180` closed-loop STROBE, `sqrtVINS`, EKF3 Z-inflation). | `TensorRT` · `GStreamer NVMM` · `ArduPilot` · `25.7 / 40.3 FPS` (`3.3x` speedup) |
 | [**robominds-acoustic-patrol**](https://github.com/Aaditya0815/robominds-acoustic-patrol) | Non-contact acoustic predictive maintenance for rotating machinery paired with an autonomous Ignition Gazebo 6 inspection rover. Zero-label AdaBN domain adaptation + Grad-CAM harmonic verification. | `PyTorch` · `ROS 2` · `99.43%` acc · `9.12 MB` INT8 (`6.09 ms` CPU) |
-| [**gesture-arm-ros2**](https://github.com/Aaditya0815/gesture-arm-ros2) | Gesture-controlled UR5e simulation using MediaPipe Pose & Hands over UDP, 8-pass iterative IK with URDF base correction, and 1€ adaptive filtering. *Best Project — Orangewood Robotics Workshop.* | `ROS 2` · `MediaPipe` · `Python` · `RViz2` |
+| [**gesture-arm-ros2**](https://github.com/Aaditya0815/gesture-arm-ros2) | Solo 3-mode gesture-controlled UR5e simulation (TELEOP, 8-state AUTO FSM, E-STOP) using MediaPipe Pose & Hands over UDP, 8-pass iterative IK with `Rz(pi)` URDF fix, and 1€ adaptive filtering. *Individual Project · Best Project — Orangewood Labs.* | `ROS 2` · `MediaPipe` · `Python` · `RViz2` |
 
 ### Predictive Maintenance, Algorithms & Systems
 
